@@ -1,0 +1,9 @@
+[project]
+name = "google-adk-cauldron"
+version = "0.1.0"
+description = "Explore Google ADK specially w.r.t. A2A and related interoperability benefits"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-adk"
+]
