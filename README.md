@@ -147,6 +147,8 @@ parent_folder/      <-- navigate to this directory
         .env
 ```
 
+
+
 ### Run using Dev UI
 
 Best if you want the full debugging, and tracing experience
@@ -156,6 +158,10 @@ adk web
 ```
 
 Open the URL provided (usually http://localhost:8000 or http://127.0.0.1:8000) directly in your browser.
+
+
+https://github.com/user-attachments/assets/1a5d0d6f-4129-483f-a8b4-8f1553f8cedc
+
 
 ### Run using Command Line
 
@@ -168,3 +174,8 @@ adk run multi_tool_agent
 ```bash
 adk api_server
 ```
+
+
+https://github.com/user-attachments/assets/5ae3b007-6a11-4016-bca4-a00b158d71c2
+
+
